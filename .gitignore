@@ -4,9 +4,14 @@ __pycache__/
 *$py.class
 
 # Data files (Pickles, raw images)
-*.pickle
-*.pkl
+# Ignore the massive 117MB dataset arrays
+X.pickle
+y.pickle
 Pediatric Chest X-ray Pneumonia/
+
+# Allow the trained model weights (~11MB) so the app works instantly
+!weights_*.pickle
+!bias_*.pickle
 
 # Node environment
 node_modules/
